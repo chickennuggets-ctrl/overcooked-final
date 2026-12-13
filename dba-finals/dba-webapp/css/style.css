@@ -108,3 +108,8 @@ input[type=radio],input[type=checkbox]{width:auto}
 .tbl[open] .top{outline:3px solid var(--mar)}
 .menu{display:flex;gap:6px;justify-content:center;margin-top:8px}
 .door{width:160px;margin:0 auto -26px;text-align:center;background:var(--bg);border:2px solid var(--mar2);border-radius:12px;font-weight:600}
+label.tbl{display:grid;justify-items:center;gap:5px;margin:0;color:var(--ink);position:relative}
+label.tbl.pick{cursor:pointer}
+.tbl input{position:absolute;opacity:0;width:1px;height:1px}
+.tbl input:checked~.top{background:#2f9e44;color:#fff;outline:3px solid var(--ink)}
+.tbl input:focus-visible~.top{outline:3px solid var(--mar)}
